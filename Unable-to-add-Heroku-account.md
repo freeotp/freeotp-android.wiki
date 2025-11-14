@@ -1,4 +1,3 @@
-# Unable to add Heroku account
 (Documented in issue [#335](https://github.com/freeotp/freeotp-android/issues/335) by [boltronics](https://github.com/boltronics) on Jun 6, 2023)
 
 I just attempted to log into an old Heroku account with the intent to ultimately terminate it to eliminate a small monthly charge, but instead, Heroku wouldn't let me sign in without first setting up 2FA. As if that wasn't inconvenient enough, attempting to scan the barcode with FreeOTP always resulted in a "Token is invalid! The token you are attempting to add is invalid. Please alert your token provider" error.
